@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bidding Project"
+  short_description: "Create concise architecture, cost, and effort bid docs"
+  default_prompt: "Use $bidding-project to analyze this project and prepare its concise bidding documentation package."
